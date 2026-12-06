@@ -413,3 +413,6 @@ other = "Documents trouvés pour {{ .found }} cantons sur {{ .total }}."
 
 [cantons_hosted]
 other = "Copie PDF hébergée sur mavai.ch"
+
+[bulletin_eu_ncii_consultation]
+other = "De nouvelles interdictions de l'IA Act sur les contenus intimes non consentis et les contenus d'abus sexuels sur mineurs s'appliquent depuis le 2 décembre 2026. La Commission consulte sur un projet de lignes directrices jusqu'au 8 janvier 2027"

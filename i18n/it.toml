@@ -413,3 +413,6 @@ other = "Trovati documenti per {{ .found }} cantoni su {{ .total }}."
 
 [cantons_hosted]
 other = "Copia PDF ospitata su mavai.ch"
+
+[bulletin_eu_ncii_consultation]
+other = "Nuovi divieti dell'AI Act su materiale intimo non consensuale e materiale pedopornografico si applicano dal 2 dicembre 2026. La Commissione avvia una consultazione sulla bozza di linee guida fino all'8 gennaio 2027"
