@@ -413,3 +413,6 @@ other = "Dokumente für {{ .found }} von {{ .total }} Kantonen gefunden."
 
 [cantons_hosted]
 other = "PDF-Kopie auf mavai.ch"
+
+[bulletin_eu_ncii_consultation]
+other = "Neue KI-Verordnung-Verbote für nicht einvernehmliches intimes Material und Material über sexuellen Kindesmissbrauch gelten ab 2. Dezember 2026. Die Kommission konsultiert Leitlinienentwürfe bis 8. Januar 2027"

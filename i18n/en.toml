@@ -413,3 +413,6 @@ other = "Documents found for {{ .found }} of {{ .total }} cantons."
 
 [cantons_hosted]
 other = "PDF copy hosted on mavai.ch"
+
+[bulletin_eu_ncii_consultation]
+other = "New AI Act bans on non-consensual intimate material and child sexual abuse material apply from 2 December 2026. The Commission is consulting on draft guidelines until 8 January 2027"
