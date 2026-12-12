@@ -1,4 +1,86 @@
 # -- New candidates --------------------------------------------------------
+- title: "Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope"
+  url: "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261202-rede-marianne-bourgoz-mk-rm26/"
+  date: "2026-12-02"
+  source: "FINMA News"
+  summary: ""
+  tags: ["swiss", "financial", "supervision", "finma"]
+  relevance: "FINMA is explicitly examining AI as a supervisory risk in financial services; this indicates concrete regulatory focus on AI governance obligations for Swiss banks and financial institutions, directly relevant to compliance officers and business managers in regulated financial sectors seeking to understand AI-specific supervision requirements."
+  accepted: n
+  featured: n
+
+- title: "TechSonar 2026-2027"
+  url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/techsonar-2026-2027"
+  date: "2026-11-11"
+  source: "EDPS"
+  summary: "TechSonar 2026-2027 francesco Wed, 11/11/2026 - 13:23 13 NOV 2026 The new TechSonar is out! The new edition covers Internet of Bodies, AI integration protocols, AI-based employee monitoring, digital content provenance and authenticity, online age assurance technologies, and post-quantum cryptogra..."
+  tags: ["eu", "data-protection", "privacy"]
+  relevance: "This report from the European Data Protection Supervisor directly addresses AI integration protocols and AI-based employee monitoring, which are specific AI governance and data protection concerns. These topics directly affect compliance officers and IT leaders deploying AI systems in enterprises regarding GDPR obligations for automated processing, employee privacy rights under Article 22, and AI-specific data protection requirements. The EDPS guidance on AI integration protocols and monitoring is a concrete compliance resource for Swiss organisations implementing AI systems."
+  accepted: n
+  featured: n
+
+- title: "EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories"
+  url: "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en"
+  date: "2026-12-08"
+  source: "EuroHPC JU Press Releases"
+  summary: "Press release 8 December 2026 EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories The call aims to develop a sovereign, open-source and interoperable AI software platform for EuroHPC AI Factories, supporting the entire machine learning lifec..."
+  tags: ["global", "eu", "computing", "infrastructure"]
+  relevance: "This concerns development of EU-sovereign AI software infrastructure and open-source platforms for machine learning lifecycle management, which directly impacts how AI system providers and deployers in Europe will implement, validate, and govern AI systems under the EU AI Act and harmonised standards. EuroHPC JU initiatives establish technical frameworks and governance patterns that Swiss AI vendors and enterprises integrating with European AI infrastructure must understand for compliance and interoperability."
+  accepted: n
+  featured: n
+
+- title: "MHRA seeks views on software and AI medical devices improvements"
+  url: "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+  date: "2026-12-11"
+  source: "MHRA"
+  summary: "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations."
+  tags: ["uk", "pharma", "medicine", "health", "regulatory"]
+  relevance: "This concerns UK regulatory guidance on AI/software medical devices, including predetermined change control plans — directly addressing governance, validation, and lifecycle management obligations for AI-based medical device developers and healthcare organisations deploying such systems."
+  accepted: n
+  featured: n
+
+- title: "Draft guidance on Predetermined Change Control Plans (PCCPs)"
+  url: "https://www.gov.uk/government/consultations/draft-guidance-on-predetermined-change-control-plans-pccps"
+  date: "2026-12-11"
+  source: "MHRA"
+  summary: "MHRA are seeking views on this new draft guidance for software-enabled medical devices and in vitro diagnostic devices."
+  tags: ["uk", "pharma", "medicine", "health", "regulatory"]
+  relevance: "This guidance on Predetermined Change Control Plans for software-enabled medical devices is directly applicable to developers and vendors building AI/ML systems for healthcare. PCCPs are a key regulatory mechanism for managing post-market updates to software and algorithms in medical devices under MHRA oversight, and understanding how to structure change control for software modifications—including AI model updates, retraining, or performance monitoring changes—is a concrete compliance obligation for medical device manufacturers deploying AI systems in the UK"
+  accepted: n
+  featured: n
+
+- title: "ETSI OpenOP Release 2 Enhances Security, Federation and AI Capabilities"
+  url: "https://www.etsi.org/newsroom/news/openop-release-2/"
+  date: "2026-12-12"
+  source: "ETSI Newsroom"
+  summary: "News 30 November 2026 ETSI OpenOP Release 2 Enhances Security, Federation and AI Capabilities ETSI's Software Development Group OpenOP announces Release 2 of its open operator platform, bringing stronger security, standards conformance, automation and end-to-end operator federation. Read more ETS..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "OpenOP Release 2 addresses standards conformance and automation capabilities relevant to AI system deployment and federation in operator environments. For software vendors and IT leaders deploying AI systems in telecommunications or critical infrastructure, ETSI standardisation work on AI-capable platforms directly informs technical implementation requirements and governance frameworks that may align with or inform European AI regulatory compliance obligations."
+  accepted: n
+  featured: n
+
+- title: "ETSI, TTC and TTA Explore New Global Partnership for Standardisation in Artificial Intelligence"
+  url: "https://www.etsi.org/newsroom/press-releases/etsi-ttc-and-tta-explore-new-global-partnership-for-standardisation-in-artificial-intelligence/"
+  date: "2026-12-12"
+  source: "ETSI Newsroom"
+  summary: "Press Release 2 November 2026 ETSI, TTC and TTA Explore New Global Partnership for Standardisation in Artificial Intelligence The world's leading artificial intelligence companies are increasingly calling for common global standards to help ensure that rapidly advancing AI remains safe, interoper..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "This concerns harmonised standards development for AI systems through ETSI (European Telecommunications Standards Institute) and international partners, which directly affects how AI software providers and organisations must design, test, and document AI systems to comply with the EU AI Act and equivalent regulations. Developers and compliance officers need to track emerging global AI standards that will shape technical conformity obligations."
+  accepted: n
+  featured: n
+
+- title: "ETSI unveils new standard to reduce production of harmful deepfakes"
+  url: "https://www.etsi.org/newsroom/press-releases/etsi-unveils-new-standard-to-reduce-production-of-harmful-deepfakes/"
+  date: "2026-12-12"
+  source: "ETSI Newsroom"
+  summary: "Press Release 29 October 2026 ETSI unveils new standard to reduce production of harmful deepfakes ETSI has released a new Technical Specification that aims to reduce the risk of generative AI systems producing harmful deepfakes. Read more ETSI unveils new standard to reduce production of harmful ..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "ETSI technical specification for generative AI systems is a harmonised standard directly applicable to AI software providers and deployers. Developers building generative AI systems and compliance officers need to understand requirements for reducing deepfake risks, which constitutes a testable technical governance obligation for AI system development and deployment."
+  accepted: n
+  featured: n
+
+
+# -- Published feed ---------------------------------------------------------
 - title: "Software Testing event at ETSI: AI Inside Out"
   url: "https://www.etsi.org/newsroom/news/software-testing-event-at-etsi-ai-inside-out/"
   date: "2026-09-19"
@@ -9,8 +91,6 @@
   accepted: n
   featured: n
 
-
-# -- Published feed ---------------------------------------------------------
 - title: "Regulamento Inteligência Artificial: Conselho e Parlamento alcançam acordo sobre as primeiras regras em matéria de IA no mundo - consilium.europa.eu"
   url: "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN0ZXSjEtdHdwdWdEZnQzZ0ZYMnRjWXRsbEJRUTBQNVk2Mk45eDFvdk12ek9xQVFtamc2TUo5LTBLb2xTaEV6eHZ2WmFRaEgwUWQ2UHR1Y09VQ3hXMUNleklfbG5XQlNLN2FlRng2R0hWcjVzUWhzcnVOTW5pS1docUoxYXZRT0gybUxpUmwwSUlFYTIyOG1VV19NUHh6bjJJLXZaUzAxZ2hiTlU5T3lsUEJNM01aN0xGOUlVLXk5aWc1Qmg1LTBMMW82VTlQNmhMTjVrZkViUkZtRzBYTkE4NHBZM2llNzQ4ZDJPWmhnUkJyYnhIMU5vdW56OTM?oc=5"
   date: "2023-12-09"
