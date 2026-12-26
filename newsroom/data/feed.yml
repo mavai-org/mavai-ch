@@ -1,4 +1,66 @@
 # -- New candidates --------------------------------------------------------
+- title: "Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope"
+  url: "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261202-rede-marianne-bourgoz-mk-rm26/"
+  date: "2026-12-02"
+  source: "FINMA News"
+  summary: ""
+  tags: ["swiss", "financial", "supervision", "finma"]
+  relevance: "This directly concerns AI-specific regulatory oversight by Switzerland's financial regulator (FINMA) regarding risks that AI systems pose in banking operations, including mortgages—a core obligation area for Swiss financial institutions deploying AI systems and a key update for compliance officers and business managers in banking sector who need to understand FINMA's AI governance expectations."
+  accepted: n
+  featured: n
+
+- title: "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project"
+  url: "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project"
+  date: "2026-12-21"
+  source: "EDPS"
+  summary: "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project ileanjoh Mon, 12/21/2026 - 12:39 22 DEC 2026 The EDPS has closed its first AI regulatory sandbox pilot project and published its Exit Report. The report sets out findings on bias detection, risk management, human oversigh..."
+  tags: ["eu", "data-protection", "privacy"]
+  relevance: "The EDPS Exit Report on its AI regulatory sandbox pilot directly addresses AI governance practices including bias detection, risk management, and human oversight—concrete operational findings relevant to AI system developers and compliance officers implementing AI governance frameworks and understanding how regulatory sandboxes assess AI conformity and risk management obligations."
+  accepted: n
+  featured: n
+
+- title: "EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories"
+  url: "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en"
+  date: "2026-12-08"
+  source: "EuroHPC JU Press Releases"
+  summary: "Press release 8 December 2026 EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories The call aims to develop a sovereign, open-source and interoperable AI software platform for EuroHPC AI Factories, supporting the entire machine learning lifec..."
+  tags: ["global", "eu", "computing", "infrastructure"]
+  relevance: "This concerns development of an open-source AI software platform for European AI infrastructure, which directly impacts AI system builders and vendors regarding interoperability standards, compliance frameworks, and governance requirements for AI systems deployed on sovereign European infrastructure. Software developers building AI systems will need to understand compatibility and regulatory requirements for systems running on EuroHPC facilities, which are subject to EU AI Act and harmonised standards governance."
+  accepted: n
+  featured: n
+
+- title: "ETSI OpenOP Release 2 Enhances Security, Federation and AI Capabilities"
+  url: "https://www.etsi.org/newsroom/news/openop-release-2/"
+  date: "2026-12-26"
+  source: "ETSI Newsroom"
+  summary: "News 30 November 2026 ETSI OpenOP Release 2 Enhances Security, Federation and AI Capabilities ETSI's Software Development Group OpenOP announces Release 2 of its open operator platform, bringing stronger security, standards conformance, automation and end-to-end operator federation. Read more ETS..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "This announcement concerns ETSI standards development for operator platforms with explicit AI capabilities integration. ETSI (European Telecommunications Standards Institute) is a recognised standards body whose work directly informs EU/Swiss regulatory frameworks. Release 2's AI capabilities, security enhancements, and standards conformance are relevant to software vendors and operators deploying AI systems in telecommunications and need to understand emerging ETSI standards that may become harmonised standards under the EU AI Act or Swiss AI regulation frameworks"
+  accepted: n
+  featured: n
+
+- title: "ETSI, TTC and TTA Explore New Global Partnership for Standardisation in Artificial Intelligence"
+  url: "https://www.etsi.org/newsroom/press-releases/etsi-ttc-and-tta-explore-new-global-partnership-for-standardisation-in-artificial-intelligence/"
+  date: "2026-12-26"
+  source: "ETSI Newsroom"
+  summary: "Press Release 2 November 2026 ETSI, TTC and TTA Explore New Global Partnership for Standardisation in Artificial Intelligence The world's leading artificial intelligence companies are increasingly calling for common global standards to help ensure that rapidly advancing AI remains safe, interoper..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "This directly concerns technical standards development for AI systems through harmonised standardisation bodies (ETSI, TTC, TTA). Software developers and vendors building AI systems, as well as compliance officers in enterprises, need to understand emerging global AI standards frameworks that will shape conformity assessment, technical documentation, and implementation requirements under the EU AI Act and equivalent regimes."
+  accepted: n
+  featured: n
+
+- title: "ETSI unveils new standard to reduce production of harmful deepfakes"
+  url: "https://www.etsi.org/newsroom/press-releases/etsi-unveils-new-standard-to-reduce-production-of-harmful-deepfakes/"
+  date: "2026-12-26"
+  source: "ETSI Newsroom"
+  summary: "Press Release 29 October 2026 ETSI unveils new standard to reduce production of harmful deepfakes ETSI has released a new Technical Specification that aims to reduce the risk of generative AI systems producing harmful deepfakes. Read more ETSI unveils new standard to reduce production of harmful ..."
+  tags: ["global", "eu", "standard", "conformity"]
+  relevance: "This concerns a new ETSI technical specification for generative AI systems designed to reduce harmful outputs (deepfakes). ETSI standards are harmonised standards under the EU AI Act framework. Software vendors and deployers of generative AI systems need to understand such technical specifications as they may become compliance requirements or best practices for demonstrating conformity with AI Act obligations regarding output safety and risk mitigation."
+  accepted: n
+  featured: n
+
+
+# -- Published feed ---------------------------------------------------------
 - title: "Software Testing event at ETSI: AI Inside Out"
   url: "https://www.etsi.org/newsroom/news/software-testing-event-at-etsi-ai-inside-out/"
   date: "2026-09-19"
@@ -9,8 +71,6 @@
   accepted: n
   featured: n
 
-
-# -- Published feed ---------------------------------------------------------
 - title: "Regulamento Inteligência Artificial: Conselho e Parlamento alcançam acordo sobre as primeiras regras em matéria de IA no mundo - consilium.europa.eu"
   url: "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN0ZXSjEtdHdwdWdEZnQzZ0ZYMnRjWXRsbEJRUTBQNVk2Mk45eDFvdk12ek9xQVFtamc2TUo5LTBLb2xTaEV6eHZ2WmFRaEgwUWQ2UHR1Y09VQ3hXMUNleklfbG5XQlNLN2FlRng2R0hWcjVzUWhzcnVOTW5pS1docUoxYXZRT0gybUxpUmwwSUlFYTIyOG1VV19NUHh6bjJJLXZaUzAxZ2hiTlU5T3lsUEJNM01aN0xGOUlVLXk5aWc1Qmg1LTBMMW82VTlQNmhMTjVrZkViUkZtRzBYTkE4NHBZM2llNzQ4ZDJPWmhnUkJyYnhIMU5vdW56OTM?oc=5"
   date: "2023-12-09"
